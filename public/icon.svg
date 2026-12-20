@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2ECFF" />
+    </linearGradient>
+    <linearGradient id="ring" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8AB8FF" />
+      <stop offset="100%" stop-color="#B69FFF" />
+    </linearGradient>
+    <linearGradient id="star" x1="112" y1="100" x2="265" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A63CF" />
+      <stop offset="55%" stop-color="#6B6FE5" />
+      <stop offset="100%" stop-color="#427CF2" />
+    </linearGradient>
+    <linearGradient id="div" x1="245" y1="255" x2="395" y2="405" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E9F9A" />
+      <stop offset="55%" stop-color="#256EEB" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="18" />
+  <path d="M188 94C196 150 222 176 278 184C222 192 196 218 188 274C180 218 154 192 98 184C154 176 180 150 188 94Z" fill="url(#star)" />
+  <circle cx="326" cy="272" r="22" fill="url(#div)" />
+  <rect x="256" y="311" width="140" height="32" rx="16" fill="url(#div)" />
+  <circle cx="326" cy="382" r="22" fill="url(#div)" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Ai Med système",
+  "description": "مساعد دراسي ذكي متعدد المواد (الرياضيات، الفيزياء والكيمياء، علوم الحياة والأرض، العربية، الفرنسية، التاريخ والجغرافيا) بواجهة هادئة ومنظمة مع دعم صور الفروض والحل التفصيلي والتصحيح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
